@@ -1,0 +1,26 @@
+{
+  "name": "marcelacifrearte",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@primeuix/themes": "^1.0.0-rc.1",
+    "@tailwindcss/vite": "^4.0.6",
+    "motion-v": "^1.7.4",
+    "primevue": "^4.2.5",
+    "swiper": "^11.2.4",
+    "tailwindcss": "^4.0.6",
+    "vue": "^3.5.13",
+    "vue-flip": "^3.0.2",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.1.0"
+  }
+}
