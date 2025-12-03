@@ -5,7 +5,7 @@
         <h1>Soy Marcela Cifre</h1>
         <p class=''>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five </p>
       </div>
-      <img src="/public/images/Obra1.jpg" alt="Imagen Marcela" class='h-[70vh] rounded-lg hidden md:block'>
+      <img src="/images/Obra1.jpg" alt="Imagen Marcela" class='h-[70vh] rounded-lg hidden md:block'>
     </section>
 
   <section class='flex items-center justify-center w-screen h-[120vh] px-6 md:px-10'>
@@ -72,11 +72,11 @@
       <h1>Museo del Prado</h1>
       <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five </p>
     </div>
-    <img src="/public/images/Obra1.jpg" alt="Imagen Marcela" class='h-[50vh] md:h-[70vh] rounded-lg '>
+    <img src="/images/Obra1.jpg" alt="Imagen Marcela" class='h-[50vh] md:h-[70vh] rounded-lg '>
   </section>
 
   <section class='w-screen h-screen flex items-center justify-center md:gap-12 px-6 md:px-10 bg-[#fcf6f2]'>
-      <img src="/public/images/Obra1.jpg" alt="Imagen Marcela" class='h-[50vh] md:h-[70vh] rounded-lg hidden md:block'>
+      <img src="/images/Obra1.jpg" alt="Imagen Marcela" class='h-[50vh] md:h-[70vh] rounded-lg hidden md:block'>
       <p class="text-center md:text-start md:w-7/10">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five </p>
   </section>
 
@@ -86,7 +86,7 @@
   </section>
 
   <section class='w-screen h-[120vh] md:h-screen flex flex-col md:flex-row gap-6 md:gap-12 items-center justify-center px-6 md:px-10 bg-[#fcf6f2]'>
-      <img src="/public/images/Obra1.jpg" alt="Imagen Marcela" class='h-[50vh] md:h-[70vh] rounded-lg'>
+      <img src="/images/Obra1.jpg" alt="Imagen Marcela" class='h-[50vh] md:h-[70vh] rounded-lg'>
       <p class="text-center md:text-start md:w-7/10">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five </p>
   </section>
 
@@ -111,10 +111,10 @@ import { VueFlip } from 'vue-flip';
 
 // Datos para los concursos, incluyendo imagen de fondo y texto
 const concursos = ref([
-  { image: '/public/images/Obra1.jpg', text: 'Texto del concurso 1' },
-  { image: '/public/images/Obra2.jpg', text: 'Texto del concurso 2' },
-  { image: '/public/images/Obra3.jpg', text: 'Texto del concurso 3' },
-  { image: '/public/images/Obra4.jpg', text: 'Texto del concurso 4' }
+  { image: '/images/Obra1.jpg', text: 'Texto del concurso 1' },
+  { image: '/images/Obra2.jpg', text: 'Texto del concurso 2' },
+  { image: '/images/Obra3.jpg', text: 'Texto del concurso 3' },
+  { image: '/images/Obra4.jpg', text: 'Texto del concurso 4' }
 ]);
 
 const exhibiciones = ref([

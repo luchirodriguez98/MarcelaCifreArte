@@ -34,7 +34,7 @@
               hover:scale-120 transition-transform duration-500 ease-in-out
             "
           >
-            <img src="/public/rrss/Print_Glyph_White.png" alt="WhatsApp">
+            <img src="/rrss/Print_Glyph_White.png" alt="WhatsApp">
           </button>
 
           <!-- Instagram -->
@@ -43,7 +43,7 @@
             target="_blank" 
             class="w-8 h-8 cursor-pointer text-[#fcf6f2] hover:scale-120 transition-transform duration-500 ease-in-out"
           >
-            <img src="/public/rrss/Instagram_Glyph_White.png" alt="Instagram">
+            <img src="/rrss/Instagram_Glyph_White.png" alt="Instagram">
           </a>
 
           <!-- Facebook -->
@@ -52,7 +52,7 @@
             target="_blank" 
             class="w-8 h-8 cursor-pointer text-[#fcf6f2] hover:scale-120 transition-transform duration-500 ease-in-out"
           >
-            <img src="/public/rrss//Facebook_Logo_Secondary.png" alt="Facebook">
+            <img src="/rrss//Facebook_Logo_Secondary.png" alt="Facebook">
           </a>
         </div>
       </motion.div>

@@ -3,7 +3,7 @@
     <!-- Video de fondo -->
     <div class="fixed top-0 left-0 z-0 w-screen h-screen">
       <video 
-        src="../../public/videos/FondoHome.mp4" 
+        src="/videos/FondoHome.mp4" 
         muted 
         loop 
         autoplay 

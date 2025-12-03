@@ -106,12 +106,12 @@ const activeIndex = ref(0);
 
 // Obras disponibles
 const obras = reactive([
-  { titulo: "Obra 1", descripcion: "Lorem Ipsum...", imagen: "/public/images/Obra1.jpg" },
-  { titulo: "Obra 2", descripcion: "Lorem Ipsum...", imagen: "/public/images/Obra2.jpg" },
-  { titulo: "Obra 3", descripcion: "Lorem Ipsum...", imagen: "/public/images/Obra3.jpg" },
-  { titulo: "Obra 4", descripcion: "Lorem Ipsum...", imagen: "/public/images/Obra4.jpg" },
-  { titulo: "Obra 5", descripcion: "Lorem Ipsum...", imagen: "/public/images/Obra5.jpg" },
-  { titulo: "Obra 6", descripcion: "Lorem Ipsum...", imagen: "/public/images/Obra6.jpg" },
+  { titulo: "Obra 1", descripcion: "Lorem Ipsum...", imagen: "/images/Obra1.jpg" },
+  { titulo: "Obra 2", descripcion: "Lorem Ipsum...", imagen: "/images/Obra2.jpg" },
+  { titulo: "Obra 3", descripcion: "Lorem Ipsum...", imagen: "/images/Obra3.jpg" },
+  { titulo: "Obra 4", descripcion: "Lorem Ipsum...", imagen: "/images/Obra4.jpg" },
+  { titulo: "Obra 5", descripcion: "Lorem Ipsum...", imagen: "/images/Obra5.jpg" },
+  { titulo: "Obra 6", descripcion: "Lorem Ipsum...", imagen: "/images/Obra6.jpg" },
 ]);
 
 // Navegación del slider

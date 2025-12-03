@@ -64,7 +64,7 @@ const openWhatsApp = () => {
 .background {
   background-image: 
     linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), 
-    url('../public/images/Obra4.jpg');
+    url('/images/Obra4.jpg');
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
